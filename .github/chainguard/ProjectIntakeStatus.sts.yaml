@@ -7,8 +7,9 @@ subject_pattern: repo:shopware(@612628)?/gh-project-automation(@948423217)?:ref:
 claim_pattern:
   workflow_ref: shopware/gh-project-automation/.github/workflows/project-intake-status.yml@refs/heads/main
 
+# Read access to issues and pull requests in all org repositories: the project API
+# leaves out items whose content the token cannot read.
 permissions:
   organization_projects: write
-
-repositories:
-  - gh-project-automation
+  issues: read
+  pull_requests: read
