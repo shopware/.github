@@ -1,0 +1,11 @@
+issuer: https://token.actions.githubusercontent.com
+subject_pattern: repo:shopware/swagrecommendations:.*
+claim_pattern:
+  workflow_ref: shopware/swagrecommendations/.github/workflows/backport\.ya?ml@.*
+permissions:
+  contents: write
+  pull_requests: write
+  workflows: write
+
+repositories:
+  - swagrecommendations
