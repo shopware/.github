@@ -11,3 +11,4 @@ permissions:
 repositories:
   - merchant-assistant-service
   - nexus-e2e
+  - swagrecommendations
