@@ -23,6 +23,7 @@ repositories:
   - SwagMigrationAssistant
   - SwagLanguagePack
   - SwagPayPal
+  - SwagPayPal-private
   - SwagSocialShopping
   - swagdigitalsalesrooms
   - shopware-configurable-listing-filters
