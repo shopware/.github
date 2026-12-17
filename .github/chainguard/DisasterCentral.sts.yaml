@@ -19,5 +19,6 @@ repositories:
   - SwagDynamicAccess
   - SwagPublisher
   - SwagSocialShopping
+  - SwagCustomNotification
   - translations
   - agentic-commerce
